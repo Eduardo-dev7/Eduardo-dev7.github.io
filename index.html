@@ -1,0 +1,1373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Técnico - Diseñador Multimedia</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="script.js">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="grain-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">Examen Técnico 2026</div>
+            <!-- <h1 class="hero-title">
+                <span class="title-line">Diseñador</span>
+                <span class="title-line highlight">Multimedia</span>
+            </h1> -->
+            <p class="hero-subtitle"></p>
+            <div class="scroll-indicator">
+                <span>Explorar</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path d="M12 5v14M19 12l-7 7-7-7"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation -->
+    <nav class="nav-container" id="nav">
+        <div class="nav-links">
+            <a href="#quiz" class="nav-link">Preguntas y Respuestas</a>
+            <a href="#analysis" class="nav-link">Análisis Web </a>
+            <a href="#proposals" class="nav-link">Propuestas</a>
+            <a href="#optimization" class="nav-link">Optimización</a>
+        </div>
+    </nav>
+
+    <!-- Quiz Section -->
+    <section class="section quiz-section" id="quiz">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Evaluación Técnica</h2>
+                <p class="section-subtitle">Demostración de conocimientos en HTML5, CSS3 y multimedia</p>
+            </div>
+
+            <div class="quiz-container" id="quizContainer">
+                <!-- Quiz questions will be injected here -->
+            </div>
+            <div class="quiz-results" id="quizResults" style="display: none;">
+                <div class="results-content">
+                    <div class="results-icon">✓</div>
+                    <h3 class="results-title">Evaluación Completada</h3>
+                    <div class="results-score">
+                        <span class="score-number" id="scoreNumber">0</span>
+                        <span class="score-total">/10</span>
+                    </div>
+                    <p class="results-message" id="resultsMessage"></p>
+                </div>
+            </div>
+
+            <!-- Answer Key Section -->
+            <div class="answer-key-section" id="answerKey" style="display: none;">
+                <h3 class="answer-key-title">📚 Guía Completa de Respuestas</h3>
+                <p class="answer-key-subtitle">Todas las respuestas correctas con sus justificaciones técnicas</p>
+                
+                <div class="answer-key-grid">
+                    <div class="answer-key-item">
+                        <div class="answer-number">1</div>
+                        <div class="answer-content">
+                            <h4>Canvas vs SVG en HTML5</h4>
+                            <p class="correct-answer"><strong>✓ Respuesta:</strong> Canvas se renderiza mediante scripts (píxel a píxel) y SVG es un formato basado en XML (vectorial).</p>
+                            <p class="answer-explanation"><strong>Justificación:</strong> Canvas utiliza JavaScript para dibujar gráficos píxel por píxel, ideal para animaciones complejas y juegos. SVG es vectorial y escalable, perfecto para gráficos que necesitan mantener calidad en diferentes tamaños.</p>
+                        </div>
+                    </div>
+
+                    <div class="answer-key-item">
+                        <div class="answer-number">2</div>
+                        <div class="answer-content">
+                            <h4>Contenido Multimedia Responsivo</h4>
+                            <p class="correct-answer"><strong>✓ Respuesta:</strong> aspect-ratio</p>
+                            <p class="answer-explanation"><strong>Justificación:</strong> La propiedad CSS aspect-ratio permite mantener proporciones sin cálculos complicados, siendo la solución más moderna y eficiente.</p>
+                        </div>
+                    </div>
+
+                    <div class="answer-key-item">
+                        <div class="answer-number">3</div>
+                        <div class="answer-content">
+                            <h4>Accesibilidad en Imágenes (WCAG)</h4>
+                            <p class="correct-answer"><strong>✓ Respuesta:</strong> alt</p>
+                            <p class="answer-explanation"><strong>Justificación:</strong> El atributo 'alt' es obligatorio según WCAG para describir imágenes a usuarios con lectores de pantalla, mejorando la accesibilidad web.</p>
+                        </div>
+                    </div>
+
+                    <div class="answer-key-item">
+                        <div class="answer-number">4</div>
+                        <div class="answer-content">
+                            <h4>Animaciones CSS Complejas</h4>
+                            <p class="correct-answer"><strong>✓ Respuesta:</strong> Definir un @keyframes y aplicarlo con animation.</p>
+                            <p class="answer-explanation"><strong>Justificación:</strong> @keyframes permite definir estados intermedios de animación con control total sobre timing, easing y secuencias complejas.</p>
+                        </div>
+                    </div>
+
+                    <div class="answer-key-item">
+                        <div class="answer-number">5</div>
+                        <div class="answer-content">
+                            <h4>Formatos de Imagen para Web</h4>
+                            <p class="correct-answer"><strong>✓ Respuesta:</strong> WebP</p>
+                            <p class="answer-explanation"><strong>Justificación:</strong> WebP ofrece mejor compresión que JPEG/PNG (hasta 30% menor tamaño), soporta transparencia y es ampliamente compatible con navegadores modernos.</p>
+                        </div>
+                    </div>
+
+                    <div class="answer-key-item">
+                        <div class="answer-number">6</div>
+                        <div class="answer-content">
+                            <h4>Box Model en CSS</h4>
+                            <p class="correct-answer"><strong>✓ Respuesta:</strong> Padding</p>
+                            <p class="answer-explanation"><strong>Justificación:</strong> Padding es el espacio interno entre el contenido y el borde. Margin es el espacio externo fuera del borde.</p>
+                        </div>
+                    </div>
+
+                    <div class="answer-key-item">
+                        <div class="answer-number">7</div>
+                        <div class="answer-content">
+                            <h4>Atributo Poster en Video</h4>
+                            <p class="correct-answer"><strong>✓ Respuesta:</strong> poster</p>
+                            <p class="answer-explanation"><strong>Justificación:</strong> El atributo 'poster' especifica la imagen que se muestra antes de reproducir el video, mejorando la experiencia de usuario.</p>
+                        </div>
+                    </div>
+
+                    <div class="answer-key-item">
+                        <div class="answer-number">8</div>
+                        <div class="answer-content">
+                            <h4>Elemento &lt;picture&gt; en HTML5</h4>
+                            <p class="correct-answer"><strong>✓ Respuesta:</strong> Para ofrecer diferentes versiones de una imagen según el tamaño de pantalla o soporte de formato (Diseño de Imágenes Adaptables).</p>
+                            <p class="answer-explanation"><strong>Justificación:</strong> &lt;picture&gt; permite responsive images con múltiples fuentes según viewport, densidad de píxeles o formato soportado (WebP, AVIF).</p>
+                        </div>
+                    </div>
+
+                    <div class="answer-key-item">
+                        <div class="answer-number">9</div>
+                        <div class="answer-content">
+                            <h4>Tipografía Fluida y Accesible</h4>
+                            <p class="correct-answer"><strong>✓ Respuesta:</strong> rem / em</p>
+                            <p class="answer-explanation"><strong>Justificación:</strong> rem/em son relativas y respetan preferencias de tamaño de fuente del usuario, mejorando accesibilidad. rem se basa en root, em en elemento padre.</p>
+                        </div>
+                    </div>
+
+                    <div class="answer-key-item">
+                        <div class="answer-number">10</div>
+                        <div class="answer-content">
+                            <h4>Media Queries en Desarrollo Multimedia</h4>
+                            <p class="correct-answer"><strong>✓ Respuesta:</strong> Aplicar diferentes estilos CSS dependiendo de las características del dispositivo (ancho, resolución, orientación).</p>
+                            <p class="answer-explanation"><strong>Justificación:</strong> Media queries son fundamentales para responsive design, permitiendo adaptar diseño según viewport, orientación, densidad de pantalla, etc.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="toggle-answer-key-btn" onclick="document.getElementById('answerKey').style.display='none'; window.scrollTo({top: 0, behavior: 'smooth'});">
+                    Volver Arriba ↑
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analysis Section -->
+    <section class="section analysis-section" id="analysis">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Análisis de Sitios Web</h2>
+                <p class="section-subtitle">Evaluación profunda de tuyu.mx y trackingsystems.mx</p>
+            </div>
+
+            <div class="analysis-grid">
+                <!-- Tuyu.mx Analysis -->
+                <div class="analysis-card">
+                    <div class="analysis-header">
+                        <div class="site-icon tuyu-icon">🌸</div>
+                        <div>
+                            <h3 class="analysis-title">Tuyu.mx</h3>
+                        </div>
+                    </div>
+
+                    <div class="analysis-content">
+                        <div class="analysis-category">
+                            <h4>🎨 Oportunidades de Diseño</h4>
+                            <ul class="analysis-list">
+                                <li><strong>Hero Section Emocional:</strong> Implementar un slider visual de alta calidad con fotografías profesionales de arreglos florales y momentos emotivos.</li>
+                                <li><strong>Storytelling Visual:</strong> Crear secciones que cuenten historias ("Flores que hablan", "Momentos que duran").</li>
+                                <li><strong>Micro-interacciones:</strong> Animaciones sutiles al hover en productos, pétalos flotantes en fondo.</li>
+                                <li><strong>Galería de Ocasiones:</strong> Categorización visual por emociones (amor, gratitud, celebración, condolencias).</li>
+                                <li><strong>Testimoniales Visuales:</strong> Video-testimonios cortos de clientes compartiendo momentos especiales.</li>
+                            </ul>
+                        </div>
+
+                        <div class="analysis-category">
+                            <h4>💎 Reposicionamiento de Marca</h4>
+                            <ul class="analysis-list">
+                                <li><strong>Fotografía de Producto Premium:</strong> Sesiones profesionales con iluminación natural, fondos elegantes y texturas sofisticadas.</li>
+                                <li><strong>Paleta Emocional:</strong> Mantener colores actuales pero añadir acentos dorados/champagne para elegancia.</li>
+                                <li><strong>Tipografía Refinada:</strong> Combinar serif elegante para títulos con sans-serif limpio para cuerpo.</li>
+                                <li><strong>Iconografía Custom:</strong> Ilustraciones florales personalizadas que reflejen la identidad de la marca.</li>
+                                <li><strong>Certificaciones y Garantías:</strong> Badges de "Frescura Garantizada", "Entrega Puntual", "Arreglos Personalizados".</li>
+                            </ul>
+                        </div>
+
+                        <div class="analysis-category">
+                            <h4>🚀 Experiencia de Usuario</h4>
+                            <ul class="analysis-list">
+                                <li><strong>Personalizador Interactivo:</strong> Herramienta para que clientes personalicen arreglos (colores, flores, mensaje).</li>
+                                <li><strong>Calendario de Recordatorios:</strong> Sistema para recordar fechas importantes (cumpleaños, aniversarios).</li>
+                                <li><strong>Vista 360°:</strong> Rotación de productos para ver arreglos desde todos los ángulos.</li>
+                                <li><strong>Chat en Vivo con Florista:</strong> Asesoría personalizada en tiempo real.</li>
+                                <li><strong>Proceso de Compra Simplificado:</strong> Checkout en 3 pasos con indicadores visuales de progreso.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TrackingSystems.mx Analysis -->
+                <div class="analysis-card">
+                    <div class="analysis-header">
+                        <div class="site-icon tracking-icon">📍</div>
+                        <div>
+                            <h3 class="analysis-title">TrackingSystems.mx</h3>
+                        </div>
+                    </div>
+
+                    <div class="analysis-content">
+                        <div class="analysis-category">
+                            <h4>🎯 Oportunidades de Diseño</h4>
+                            <ul class="analysis-list">
+                                <li><strong>Dashboard Interactivo:</strong> Demo visual del sistema de rastreo en tiempo real.</li>
+                                <li><strong>Infografías Técnicas:</strong> Explicación visual de cómo funciona la tecnología GPS.</li>
+                                <li><strong>Casos de Uso Visuales:</strong> Antes/después con métricas de mejora para diferentes industrias.</li>
+                                <li><strong>Animaciones de Producto:</strong> Renders 3D de dispositivos GPS con etiquetas interactivas.</li>
+                                <li><strong>Mapa Interactivo:</strong> Visualización de cobertura y casos de éxito geográficamente.</li>
+                            </ul>
+                        </div>
+
+                        <div class="analysis-category">
+                            <h4>💼 Reposicionamiento de Marca</h4>
+                            <ul class="analysis-list">
+                                <li><strong>Sección de Casos de Estudio:</strong> Documentación detallada de implementaciones exitosas con ROI.</li>
+                                <li><strong>Calculadora de ROI:</strong> Herramienta interactiva para estimar ahorros.</li>
+                                <li><strong>Comparativa de Planes:</strong> Tabla interactiva que destaque diferencias y beneficios.</li>
+                                <li><strong>Certificaciones Visibles:</strong> Logos de partners, certificaciones de seguridad, awards.</li>
+                                <li><strong>Video Demo Profesional:</strong> Walkthrough del sistema narrado profesionalmente.</li>
+                            </ul>
+                        </div>
+
+                        <div class="analysis-category">
+                            <h4>🔧 UX/UI Técnico</h4>
+                            <ul class="analysis-list">
+                                <li><strong>Arquitectura de Información:</strong> Reorganizar contenido por industria/tipo de flota.</li>
+                                <li><strong>Documentación Accesible:</strong> Centro de recursos con guías descargables en PDF.</li>
+                                <li><strong>Formulario de Contacto Inteligente:</strong> Campos dinámicos según tipo de negocio.</li>
+                                <li><strong>Comparador de Productos:</strong> Matriz interactiva de características.</li>
+                                <li><strong>Integración de Webinars:</strong> Calendario de demos en vivo y capacitaciones.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Proposals -->
+    <section class="section proposals-section" id="proposals">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Estrategia de Contenido</h2>
+                <p class="section-subtitle">5 Propuestas para Redes Sociales - Tuyu.mx</p>
+            </div>
+
+            <div class="proposals-grid">
+                <!-- Proposal 1 -->
+                <div class="proposal-card" data-proposal="1">
+                    <div class="proposal-header">
+                        <div class="proposal-number">01</div>
+                        <div class="proposal-platforms">
+                            <span class="platform instagram">Instagram</span>
+                            <span class="platform facebook">Facebook</span>
+                        </div>
+                    </div>
+
+                    <div class="proposal-visual">
+                        <div class="visual-placeholder proposal-1-visual">
+                            <span class="visual-icon">📸</span>
+                            <p>Carrusel de 5 imágenes: Proceso de creación de arreglo desde cero</p>
+                        </div>
+                    </div>
+
+                    <div class="proposal-content">
+                        <h3 class="proposal-title">Detrás de Cada Pétalo, Una Historia</h3>
+                        
+                        <div class="copy-section">
+                            <h4>Copy In (Caption)</h4>
+                            <p class="copy-text">
+                                "✨ Cada arreglo cuenta una historia única...<br><br>
+                                
+                                Swipe para ver cómo transformamos tus emociones en flores 🌸<br><br>
+                                
+                                1️⃣ Selección personalizada de flores frescas<br>
+                                2️⃣ Composición artesanal con atención al detalle<br>
+                                3️⃣ Empaque elegante que protege cada pétalo<br>
+                                4️⃣ Mensaje personalizado a mano<br>
+                                5️⃣ Momento de entrega que emociona<br><br>
+                                
+                                💐 ¿Para quién será tu próximo arreglo?"
+                            </p>
+                        </div>
+
+                        <div class="copy-section">
+                            <h4>Copy Out (CTA)</h4>
+                            <p class="copy-text">
+                                "🌹 Enlace en bio para crear tu arreglo personalizado<br>
+                                📞 DM para asesoría de nuestros expertos floristas"
+                            </p>
+                        </div>
+
+                        <div class="hashtags-section">
+                            <h4>Hashtags</h4>
+                            <div class="hashtags">
+                                <span>#FloresConAmor</span>
+                                <span>#TuyuMoments</span>
+                                <span>#ArreglosFlorales</span>
+                                <span>#FloresFrescas</span>
+                                <span>#RegaloPerfecto</span>
+                                <span>#FloreriaMX</span>
+                                <span>#DetallesQueEnamoran</span>
+                                <span>#FloristeriaMexico</span>
+                            </div>
+                        </div>
+
+                        <div class="objectives-section">
+                            <h4>Objetivos</h4>
+                            <ul>
+                                <li><strong>Engagement:</strong> Generar interacción mostrando el proceso artesanal</li>
+                                <li><strong>Brand Awareness:</strong> Posicionar a Tuyu como florería premium y detallista</li>
+                                <li><strong>Conversión:</strong> Dirigir tráfico al sitio web para pedidos personalizados</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proposal 2 -->
+                <div class="proposal-card" data-proposal="2">
+                    <div class="proposal-header">
+                        <div class="proposal-number">02</div>
+                        <div class="proposal-platforms">
+                            <span class="platform tiktok">TikTok</span>
+                            <span class="platform reels">Reels</span>
+                        </div>
+                    </div>
+
+                    <div class="proposal-visual">
+                        <div class="visual-placeholder proposal-2-visual">
+                            <span class="visual-icon">🎬</span>
+                            <p>Video corto (15-30s): Transformación rápida de flores en arreglo con música trending</p>
+                        </div>
+                    </div>
+
+                    <div class="proposal-content">
+                        <h3 class="proposal-title">Trending: "POV: Sorprendiste a Alguien Especial"</h3>
+                        
+                        <div class="copy-section">
+                            <h4>Copy In (On-screen text)</h4>
+                            <p class="copy-text">
+                                "POV: Decidiste sorprender a tu mamá/pareja/mejor amiga 💐<br><br>
+                                
+                                *Time-lapse de florista creando arreglo*<br>
+                                *Corte a reacción de la persona recibiendo*<br>
+                                *Texto en pantalla: 'Su cara: No tiene precio'*"
+                            </p>
+                        </div>
+
+                        <div class="copy-section">
+                            <h4>Copy Out (Description)</h4>
+                            <p class="copy-text">
+                                "Las mejores sorpresas llevan flores 🌸✨<br><br>
+                                
+                                📦 Entrega el mismo día en CDMX<br>
+                                💝 Arreglos desde $599<br>
+                                🎁 Mensaje personalizado gratis<br><br>
+                                
+                                👉 Link en bio para ordenar"
+                            </p>
+                        </div>
+
+                        <div class="hashtags-section">
+                            <h4>Hashtags</h4>
+                            <div class="hashtags">
+                                <span>#POV</span>
+                                <span>#Sorpresa</span>
+                                <span>#FloresTikTok</span>
+                                <span>#RegalosPerfectos</span>
+                                <span>#TuyuFlores</span>
+                                <span>#CDMX</span>
+                                <span>#FloristaTikTok</span>
+                            </div>
+                        </div>
+
+                        <div class="objectives-section">
+                            <h4>Objetivos</h4>
+                            <ul>
+                                <li><strong>Viral Reach:</strong> Aprovechar trending audio y formato POV para alcance masivo</li>
+                                <li><strong>Youth Audience:</strong> Conectar con audiencia más joven (18-35 años)</li>
+                                <li><strong>Social Proof:</strong> Mostrar reacciones reales para generar confianza</li>
+                                <li><strong>Ventas:</strong> Promocionar servicio de entrega mismo día</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proposal 3 -->
+                <div class="proposal-card" data-proposal="3">
+                    <div class="proposal-header">
+                        <div class="proposal-number">03</div>
+                        <div class="proposal-platforms">
+                            <span class="platform instagram">Instagram Stories</span>
+                            <span class="platform facebook">Facebook Stories</span>
+                        </div>
+                    </div>
+
+                    <div class="proposal-visual">
+                        <div class="visual-placeholder proposal-3-visual">
+                            <span class="visual-icon">📊</span>
+                            <p>Serie de Stories interactivas con encuestas y stickers de preguntas</p>
+                        </div>
+                    </div>
+
+                    <div class="proposal-content">
+                        <h3 class="proposal-title">Quiz Interactivo: "¿Qué Flor Eres?"</h3>
+                        
+                        <div class="copy-section">
+                            <h4>Copy In (Story Sequence)</h4>
+                            <p class="copy-text">
+                                <strong>Story 1:</strong> "¿Quieres saber qué flor representa tu personalidad? 🌺 Responde 5 preguntas rápidas ⬇️"<br><br>
+                                
+                                <strong>Story 2-6:</strong> Preguntas con opciones (stickers interactivos)<br>
+                                - "¿Tu plan perfecto de fin de semana?"<br>
+                                - "¿Cómo te describen tus amigos?"<br>
+                                - "¿Tu color favorito?"<br>
+                                - etc.<br><br>
+                                
+                                <strong>Story 7:</strong> "¡Eres una Rosa! 🌹 Elegante, clásica y siempre especial"<br>
+                                *Imagen de arreglo de rosas con descripción*
+                            </p>
+                        </div>
+
+                        <div class="copy-section">
+                            <h4>Copy Out (Final Story)</h4>
+                            <p class="copy-text">
+                                "💐 ¿Te gustó tu resultado?<br><br>
+                                
+                                Regálale a alguien especial el arreglo de SU flor<br><br>
+                                
+                                👆 Swipe up para ver todos nuestros arreglos<br>
+                                📲 DM para descuento especial del 15%<br><br>
+                                
+                                Código: MIFLOR15"
+                            </p>
+                        </div>
+
+                        <div class="hashtags-section">
+                            <h4>Hashtags</h4>
+                            <div class="hashtags">
+                                <span>#QuizFlores</span>
+                                <span>#PersonalidadFloral</span>
+                                <span>#TuyuQuiz</span>
+                                <span>#InteractiveContent</span>
+                            </div>
+                        </div>
+
+                        <div class="objectives-section">
+                            <h4>Objetivos</h4>
+                            <ul>
+                                <li><strong>Engagement Alto:</strong> Stories interactivas generan hasta 3x más interacción</li>
+                                <li><strong>Data Collection:</strong> Conocer preferencias de audiencia para segmentación</li>
+                                <li><strong>Conversión Directa:</strong> Cupón de descuento exclusivo para Stories</li>
+                                <li><strong>Shareability:</strong> Contenido que las personas comparten en sus propias Stories</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proposal 4 -->
+                <div class="proposal-card" data-proposal="4">
+                    <div class="proposal-header">
+                        <div class="proposal-number">04</div>
+                        <div class="proposal-platforms">
+                            <span class="platform linkedin">LinkedIn</span>
+                            <span class="platform facebook">Facebook</span>
+                        </div>
+                    </div>
+
+                    <div class="proposal-visual">
+                        <div class="visual-placeholder proposal-4-visual">
+                            <span class="visual-icon">💼</span>
+                            <p>Imagen profesional: Escritorio corporativo con arreglo floral elegante</p>
+                        </div>
+                    </div>
+
+                    <div class="proposal-content">
+                        <h3 class="proposal-title">Programa Corporativo de Fidelización</h3>
+                        
+                        <div class="copy-section">
+                            <h4>Copy In (Post)</h4>
+                            <p class="copy-text">
+                                "🌸 ¿Tu empresa reconoce los logros de su equipo?<br><br>
+                                
+                                En Tuyu entendemos que los detalles hacen la diferencia en la cultura corporativa.<br><br>
+                                
+                                Nuestro Programa Empresarial incluye:<br>
+                                ✓ Arreglos mensuales para oficina<br>
+                                ✓ Flores para cumpleaños de equipo<br>
+                                ✓ Envíos especiales para eventos corporativos<br>
+                                ✓ Descuentos preferenciales del 20%<br>
+                                ✓ Facturación simplificada<br>
+                                ✓ Asistente personal dedicado<br><br>
+                                
+                                Más de 50 empresas confían en nosotros para alegrar sus espacios de trabajo.<br><br>
+                                
+                                💼 Un ambiente florido es un equipo más feliz y productivo."
+                            </p>
+                        </div>
+
+                        <div class="copy-section">
+                            <h4>Copy Out (CTA)</h4>
+                            <p class="copy-text">
+                                "📩 Envíanos un mensaje para agendar una presentación sin compromiso<br>
+                                🔗 Más información en: tuyu.mx/empresas<br><br>
+                                
+                                #CulturaOrganizacional #BienestarLaboral #FloresCorporativas"
+                            </p>
+                        </div>
+
+                        <div class="hashtags-section">
+                            <h4>Hashtags</h4>
+                            <div class="hashtags">
+                                <span>#RecursosHumanos</span>
+                                <span>#CulturaEmpresarial</span>
+                                <span>#BienestarCorporativo</span>
+                                <span>#OficinasFelices</span>
+                                <span>#B2B</span>
+                                <span>#EmpresasMX</span>
+                            </div>
+                        </div>
+
+                        <div class="objectives-section">
+                            <h4>Objetivos</h4>
+                            <ul>
+                                <li><strong>B2B Lead Generation:</strong> Captar empresas para contratos recurrentes</li>
+                                <li><strong>Ticket Promedio Mayor:</strong> Ventas corporativas son 5x más grandes</li>
+                                <li><strong>Autoridad de Marca:</strong> Posicionarse en sector corporativo</li>
+                                <li><strong>Partnerships:</strong> Crear relaciones a largo plazo con empresas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proposal 5 -->
+                <div class="proposal-card" data-proposal="5">
+                    <div class="proposal-header">
+                        <div class="proposal-number">05</div>
+                        <div class="proposal-platforms">
+                            <span class="platform instagram">Instagram</span>
+                            <span class="platform facebook">Facebook</span>
+                            <span class="platform pinterest">Pinterest</span>
+                        </div>
+                    </div>
+
+                    <div class="proposal-visual">
+                        <div class="visual-placeholder proposal-5-visual">
+                            <span class="visual-icon">🎨</span>
+                            <p>Infografía estacional: "Guía de Flores por Temporada"</p>
+                        </div>
+                    </div>
+
+                    <div class="proposal-content">
+                        <h3 class="proposal-title">Contenido Educativo: "El Lenguaje de las Flores"</h3>
+                        
+                        <div class="copy-section">
+                            <h4>Copy In (Caption)</h4>
+                            <p class="copy-text">
+                                "🌺 ¿Sabías que cada flor tiene su propio significado?<br><br>
+                                
+                                El arte victoriano del 'lenguaje de las flores' permitía expresar emociones que las palabras no podían.<br><br>
+                                
+                                💐 Guía de significados:<br>
+                                🌹 Rosas rojas → Amor apasionado<br>
+                                🌻 Girasoles → Lealtad y admiración<br>
+                                🌸 Peonías → Romance y prosperidad<br>
+                                🌷 Tulipanes → Declaración de amor perfecto<br>
+                                💮 Orquídeas → Belleza y fuerza<br>
+                                🌼 Margaritas → Inocencia y alegría<br><br>
+                                
+                                Swipe para ver más flores y sus significados especiales ➡️<br><br>
+                                
+                                💭 ¿Cuál es tu flor favorita? Cuéntanos en los comentarios"
+                            </p>
+                        </div>
+
+                        <div class="copy-section">
+                            <h4>Copy Out (CTA)</h4>
+                            <p class="copy-text">
+                                "📚 Descarga nuestra 'Guía Completa del Lenguaje Floral' gratis<br>
+                                🔗 Link en bio<br><br>
+                                
+                                🎁 Y recibe 10% OFF en tu primer pedido con código: LENGUAJE10"
+                            </p>
+                        </div>
+
+                        <div class="hashtags-section">
+                            <h4>Hashtags</h4>
+                            <div class="hashtags">
+                                <span>#LenguajeDeLasFlores</span>
+                                <span>#SignificadoFlores</span>
+                                <span>#FlowerMeaning</span>
+                                <span>#CulturaFloral</span>
+                                <span>#EducaciónFloral</span>
+                                <span>#TuyuEducates</span>
+                                <span>#FlowerLanguage</span>
+                            </div>
+                        </div>
+
+                        <div class="objectives-section">
+                            <h4>Objetivos</h4>
+                            <ul>
+                                <li><strong>Thought Leadership:</strong> Posicionar a Tuyu como expertos en el tema</li>
+                                <li><strong>Lead Magnet:</strong> Capturar emails con descarga de guía PDF</li>
+                                <li><strong>Evergreen Content:</strong> Contenido atemporal que genera tráfico continuo</li>
+                                <li><strong>Pinterest Strategy:</strong> Contenido altamente "pineable" para tráfico orgánico</li>
+                                <li><strong>Community Building:</strong> Generar conversación en comentarios</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Optimization Section -->
+    <section class="section optimization-section" id="optimization">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Optimización de Rendimiento</h2>
+                <p class="section-subtitle">Estrategias para mejorar los tiempos de carga</p>
+            </div>
+
+            <div class="optimization-tabs">
+                <button class="tab-button active" data-tab="tuyu">Tuyu.mx</button>
+                <button class="tab-button " data-tab="tracking">TrackingSystems.mx</button>
+            </div>
+
+            <div class="optimization-content">
+                <!-- Tuyu.mx Optimization -->
+                <div class="tab-content active" id="tuyu-tab">
+                    <div class="optimization-grid">
+                        <div class="optimization-item">
+                            <div class="optimization-icon">🖼️</div>
+                            <h3>Optimización de Imágenes</h3>
+                            <div class="metric-card">
+                                <div class="metric-before">Antes: 2.5 MB promedio</div>
+                                <div class="metric-arrow">→</div>
+                                <div class="metric-after">Después: 150 KB</div>
+                            </div>
+                            <ul class="optimization-list">
+                                <li><strong>Formato WebP:</strong> Convertir todas las imágenes a WebP con fallback JPG</li>
+                                <li><strong>Lazy Loading:</strong> Implementar loading="lazy" en todas las imágenes below the fold</li>
+                                <li><strong>Responsive Images:</strong> Usar srcset con múltiples tamaños (320w, 768w, 1024w, 1920w)</li>
+                                <li><strong>Compresión:</strong> Reducir calidad a 80% sin pérdida visual perceptible</li>
+                                <li><strong>CDN:</strong> Servir imágenes desde Cloudflare Images o similar</li>
+                            </ul>
+                            <div class="code-example">
+                                <pre><code>&lt;picture&gt;
+  &lt;source srcset="flores.webp" type="image/webp"&gt;
+  &lt;source srcset="flores.jpg" type="image/jpeg"&gt;
+  &lt;img src="flores.jpg" alt="Arreglo floral" loading="lazy"&gt;
+&lt;/picture&gt;</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="optimization-item">
+                            <div class="optimization-icon">⚡</div>
+                            <h3>JavaScript y CSS</h3>
+                            <div class="metric-card">
+                                <div class="metric-before">Antes: 850 KB JS</div>
+                                <div class="metric-arrow">→</div>
+                                <div class="metric-after">Después: 120 KB</div>
+                            </div>
+                            <ul class="optimization-list">
+                                <li><strong>Code Splitting:</strong> Dividir JavaScript en chunks por ruta</li>
+                                <li><strong>Tree Shaking:</strong> Eliminar código no utilizado</li>
+                                <li><strong>Minificación:</strong> Usar Terser para comprimir JavaScript</li>
+                                <li><strong>Critical CSS:</strong> Inline del CSS crítico en &lt;head&gt;</li>
+                                <li><strong>Async/Defer:</strong> Cargar scripts no críticos de forma diferida</li>
+                                <li><strong>Remove jQuery:</strong> Reemplazar con Vanilla JS (ahorro ~85 KB)</li>
+                            </ul>
+                        </div>
+
+                        <div class="optimization-item">
+                            <div class="optimization-icon">🗄️</div>
+                            <h3>Caché y Server</h3>
+                            <ul class="optimization-list">
+                                <li><strong>Browser Cache:</strong> Headers de cache-control para assets estáticos (1 año)</li>
+                                <li><strong>Service Worker:</strong> PWA con cache de recursos para offline-first</li>
+                                <li><strong>HTTP/2:</strong> Activar en servidor para multiplexing</li>
+                                <li><strong>Gzip/Brotli:</strong> Compresión de texto (HTML, CSS, JS, JSON)</li>
+                                <li><strong>DNS Prefetch:</strong> &lt;link rel="dns-prefetch" href="//cdn.tuyu.mx"&gt;</li>
+                            </ul>
+                        </div>
+
+                        <div class="optimization-item">
+                            <div class="optimization-icon">📊</div>
+                            <h3>Base de Datos y Backend</h3>
+                            <ul class="optimization-list">
+                                <li><strong>Query Optimization:</strong> Indexar columnas frecuentemente consultadas</li>
+                                <li><strong>Redis Cache:</strong> Cachear productos y categorías populares</li>
+                                <li><strong>API Response:</strong> Limitar campos innecesarios en JSON responses</li>
+                                <li><strong>Pagination:</strong> Implementar cursor-based pagination en listados</li>
+                                <li><strong>Compression:</strong> Gzip en API responses</li>
+                            </ul>
+                        </div>
+
+                        <div class="optimization-item">
+                            <div class="optimization-icon">🎯</div>
+                            <h3>Third-Party Scripts</h3>
+                            <ul class="optimization-list">
+                                <li><strong>Audit:</strong> Eliminar trackers y scripts no esenciales</li>
+                                <li><strong>Google Tag Manager:</strong> Cargar analytics de forma asíncrona</li>
+                                <li><strong>Font Loading:</strong> Usar font-display: swap para Google Fonts</li>
+                                <li><strong>Preconnect:</strong> Para dominios externos críticos</li>
+                                <li><strong>Facade Pattern:</strong> Cargar widgets sociales solo al interactuar</li>
+                            </ul>
+                        </div>
+
+                        <div class="optimization-item">
+                            <div class="optimization-icon">📱</div>
+                            <h3>Mobile Optimization</h3>
+                            <ul class="optimization-list">
+                                <li><strong>Viewport Meta:</strong> Configuración correcta para mobile</li>
+                                <li><strong>Touch Targets:</strong> Mínimo 48x48px para botones</li>
+                                <li><strong>AMP Opcional:</strong> Páginas de producto en AMP para Google Discovery</li>
+                                <li><strong>Reduced Motion:</strong> Respetar prefers-reduced-motion</li>
+                                <li><strong>Mobile-First CSS:</strong> Cargar estilos mobile primero</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="performance-metrics">
+                        <h3>Resultados Esperados</h3>
+                        <div class="metrics-grid">
+                            <div class="metric-box">
+                                <div class="metric-label">Lighthouse Score</div>
+                                <div class="metric-value">45 → 92</div>
+                                <div class="metric-improvement">+104%</div>
+                            </div>
+                            <div class="metric-box">
+                                <div class="metric-label">First Contentful Paint</div>
+                                <div class="metric-value">3.2s → 0.8s</div>
+                                <div class="metric-improvement">-75%</div>
+                            </div>
+                            <div class="metric-box">
+                                <div class="metric-label">Time to Interactive</div>
+                                <div class="metric-value">6.5s → 2.1s</div>
+                                <div class="metric-improvement">-68%</div>
+                            </div>
+                            <div class="metric-box">
+                                <div class="metric-label">Total Page Size</div>
+                                <div class="metric-value">4.2 MB → 850 KB</div>
+                                <div class="metric-improvement">-80%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TrackingSystems.mx Optimization -->
+                <div class="tab-content" id="tracking-tab">
+                    <div class="optimization-grid">
+                        <div class="optimization-item">
+                            <div class="optimization-icon">🗺️</div>
+                            <h3>Mapas y Geolocalización</h3>
+                            <div class="metric-card">
+                                <div class="metric-before">Antes: 1.8 MB maps</div>
+                                <div class="metric-arrow">→</div>
+                                <div class="metric-after">Después: 320 KB</div>
+                            </div>
+                            <ul class="optimization-list">
+                                <li><strong>Static Maps:</strong> Usar mapas estáticos para previews, cargar interactivo solo al click</li>
+                                <li><strong>Map Lazy Load:</strong> Inicializar Google Maps solo cuando visible en viewport</li>
+                                <li><strong>Vector Tiles:</strong> Usar Mapbox GL para tiles vectoriales más ligeros</li>
+                                <li><strong>Clustering:</strong> Agrupar marcadores cercanos para reducir elementos DOM</li>
+                                <li><strong>Throttle Updates:</strong> Limitar actualizaciones de posición en tiempo real (5s en vez de 1s)</li>
+                            </ul>
+                        </div>
+
+                        <div class="optimization-item">
+                            <div class="optimization-icon">📡</div>
+                            <h3>Real-Time Data</h3>
+                            <ul class="optimization-list">
+                                <li><strong>WebSocket Efficiency:</strong> Comprimir mensajes con MessagePack en lugar de JSON</li>
+                                <li><strong>Delta Updates:</strong> Enviar solo cambios en posición, no todo el objeto</li>
+                                <li><strong>Batch Processing:</strong> Agrupar updates cada 3-5 segundos</li>
+                                <li><strong>Connection Pool:</strong> Reusar conexiones WebSocket</li>
+                                <li><strong>Reconnection Strategy:</strong> Exponential backoff para reconexiones</li>
+                            </ul>
+                        </div>
+
+                        <div class="optimization-item">
+                            <div class="optimization-icon">📈</div>
+                            <h3>Data Visualization</h3>
+                            <ul class="optimization-list">
+                                <li><strong>Canvas over SVG:</strong> Usar Canvas para gráficas con +1000 puntos</li>
+                                <li><strong>Data Sampling:</strong> Muestreo inteligente para visualizaciones históricas</li>
+                                <li><strong>Virtual Scrolling:</strong> Para tablas largas de datos</li>
+                                <li><strong>Chart.js → Lightweight:</strong> Considerar uPlot (10KB vs 200KB)</li>
+                                <li><strong>Progressive Loading:</strong> Cargar data agregada primero, detalles on-demand</li>
+                            </ul>
+                        </div>
+
+                        <div class="optimization-item">
+                            <div class="optimization-icon">🔐</div>
+                            <h3>Seguridad y Auth</h3>
+                            <ul class="optimization-list">
+                                <li><strong>JWT Storage:</strong> HttpOnly cookies en lugar de localStorage</li>
+                                <li><strong>Token Refresh:</strong> Refresh tokens en background sin bloquear UI</li>
+                                <li><strong>Rate Limiting:</strong> Client-side debounce de requests API</li>
+                                <li><strong>CSP Headers:</strong> Content Security Policy estricta</li>
+                                <li><strong>CORS Optimization:</strong> Preflight cache aumentado</li>
+                            </ul>
+                        </div>
+
+                        <div class="optimization-item">
+                            <div class="optimization-icon">⚙️</div>
+                            <h3>SPA Performance</h3>
+                            <ul class="optimization-list">
+                                <li><strong>Route-based Splitting:</strong> Lazy load de cada módulo del dashboard</li>
+                                <li><strong>Memoization:</strong> React.memo/useMemo para componentes pesados</li>
+                                <li><strong>Virtual Lists:</strong> react-window para listados largos</li>
+                                <li><strong>State Management:</strong> Zustand en lugar de Redux (menor overhead)</li>
+                                <li><strong>Bundle Analysis:</strong> webpack-bundle-analyzer para identificar bloat</li>
+                            </ul>
+                        </div>
+
+                        <div class="optimization-item">
+                            <div class="optimization-icon">🚀</div>
+                            <h3>Infrastructure</h3>
+                            <ul class="optimization-list">
+                                <li><strong>CDN Geographic:</strong> Cloudflare con edge caching en múltiples regiones</li>
+                                <li><strong>Load Balancer:</strong> Distribución de carga entre múltiples instancias</li>
+                                <li><strong>Auto-scaling:</strong> Escalar instancias según tráfico</li>
+                                <li><strong>Database Read Replicas:</strong> Para consultas de solo lectura</li>
+                                <li><strong>Monitoring:</strong> New Relic o Datadog para identificar cuellos de botella</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="performance-metrics">
+                        <h3>Resultados Esperados</h3>
+                        <div class="metrics-grid">
+                            <div class="metric-box">
+                                <div class="metric-label">Dashboard Load</div>
+                                <div class="metric-value">4.8s → 1.2s</div>
+                                <div class="metric-improvement">-75%</div>
+                            </div>
+                            <div class="metric-box">
+                                <div class="metric-label">Map Initialization</div>
+                                <div class="metric-value">2.1s → 0.5s</div>
+                                <div class="metric-improvement">-76%</div>
+                            </div>
+                            <div class="metric-box">
+                                <div class="metric-label">API Response Time</div>
+                                <div class="metric-value">850ms → 180ms</div>
+                                <div class="metric-improvement">-79%</div>
+                            </div>
+                            <div class="metric-box">
+                                <div class="metric-label">Bundle Size</div>
+                                <div class="metric-value">2.8 MB → 620 KB</div>
+                                <div class="metric-improvement">-78%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <!-- <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2 class="contact-title">¿Listo para llevar tu presencia digital al siguiente nivel?</h2>
+                <p class="contact-subtitle">Transformemos juntos tu visión en experiencias digitales memorables</p>
+                
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">📧</div>
+                        <h3>Email</h3>
+                        <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="186c6d7b776a6a7d77587d727d75687477367b7775">[email&#160;protected]</a></p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">💼</div>
+                        <h3>LinkedIn</h3>
+                        <p>linkedin.com/in/tuperfil</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">🎨</div>
+                        <h3>Portfolio</h3>
+                        <p>tuportfolio.com</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">📱</div>
+                        <h3>WhatsApp</h3>
+                        <p>+52 55 1234 5678</p>
+                    </div>
+                </div>
+
+                <div class="skills-showcase">
+                    <h3>Stack Técnico</h3>
+                    <div class="skills-tags">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Vue.js</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">WordPress</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Adobe Creative Suite</span>
+                        <span class="skill-tag">After Effects</span>
+                        <span class="skill-tag">Premiere Pro</span>
+                        <span class="skill-tag">Web Performance</span>
+                        <span class="skill-tag">SEO</span>
+                        <span class="skill-tag">UX/UI Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+
+<script>
+    // Quiz Data with correct answers and justifications
+const quizData = [
+    {
+        number: 1,
+        question: "¿Cuál es la diferencia principal entre los elementos &lt;canvas&gt; y &lt;svg&gt; en HTML5?",
+        options: [
+            
+            "Canvas se renderiza mediante scripts (píxel a píxel) y SVG es un formato basado en XML (vectorial).",
+            
+        ],
+        correct: 1,
+        justification: "Canvas utiliza JavaScript para dibujar gráficos píxel por píxel, ideal para animaciones complejas y juegos. SVG es vectorial y escalable, perfecto para gráficos que necesitan mantener calidad en diferentes tamaños."
+    },
+    {
+        number: 2,
+        question: "Para asegurar que un contenido multimedia (como un video) sea responsivo y mantenga su relación de aspecto en CSS moderno, ¿qué propiedad es la más eficiente?",
+        options: [
+            "aspect-ratio",
+            
+        ],
+        correct: 0,
+        justification: "La propiedad CSS aspect-ratio permite mantener proporciones sin cálculos complicados, siendo la solución más moderna y eficiente."
+    },
+    {
+        number: 3,
+        question: "¿Qué atributo es indispensable en una etiqueta &lt;img&gt; para cumplir con los estándares de accesibilidad (WCAG)?",
+        options: [
+            
+            "alt",
+            
+        ],
+        correct: 2,
+        justification: "El atributo 'alt' es obligatorio según WCAG para describir imágenes a usuarios con lectores de pantalla, mejorando la accesibilidad web."
+    },
+    {
+        number: 4,
+        question: "Si necesitas realizar una animación compleja que requiere un control preciso de tiempos y estados intermedios, ¿cuál es la sintaxis correcta en CSS?",
+        options: [
+            
+            "Definir un @keyframes y aplicarlo con animation."
+        ],
+        correct: 3,
+        justification: "@keyframes permite definir estados intermedios de animación con control total sobre timing, easing y secuencias complejas."
+    },
+    {
+        number: 5,
+        question: "¿Cuál de los siguientes formatos de imagen es preferible para la web actualmente debido a su alta compresión y soporte de transparencia?",
+        options: [
+            "WebP",
+        ],
+        correct: 2,
+        justification: "WebP ofrece mejor compresión que JPEG/PNG (hasta 30% menor tamaño), soporta transparencia y es ampliamente compatible con navegadores modernos."
+    },
+    {
+        number: 6,
+        question: "En el modelo de caja de CSS (Box Model), ¿qué propiedad define el espacio entre el contenido del elemento y su borde?",
+        options: [
+            
+            "Padding",
+            
+        ],
+        correct: 1,
+        justification: "Padding es el espacio interno entre el contenido y el borde. Margin es el espacio externo fuera del borde."
+    },
+    {
+        number: 7,
+        question: "Al integrar video en una web mediante la etiqueta &lt;video&gt;, ¿qué atributo se utiliza para mostrar una imagen previa antes de que se reproduzca el video?",
+        options: [
+            
+            "poster",
+        ],
+        correct: 2,
+        justification: "El atributo 'poster' especifica la imagen que se muestra antes de reproducir el video, mejorando la experiencia de usuario."
+    },
+    {
+        number: 8,
+        question: "¿Para qué se utiliza el elemento &lt;picture&gt; en HTML5?",
+        options: [
+            
+            "Para ofrecer diferentes versiones de una imagen según el tamaño de pantalla o soporte de formato (Diseño de Imágenes Adaptables).",
+            
+        ],
+        correct: 1,
+        justification: "&lt;picture&gt; permite responsive images con múltiples fuentes según viewport, densidad de píxeles o formato soportado (WebP, AVIF)."
+    },
+    {
+        number: 9,
+        question: "¿Qué unidad de medida en CSS se adapta mejor a la creación de tipografía fluida y accesible?",
+        options: [
+        
+            "rem / em",
+            
+        ],
+        correct: 2,
+        justification: "rem/em son relativas y respetan preferencias de tamaño de fuente del usuario, mejorando accesibilidad. rem se basa en root, em en elemento padre."
+    },
+    {
+        number: 10,
+        question: "¿Cuál es la función principal de las \"Media Queries\" en el desarrollo multimedia?",
+        options: [
+            
+            "Aplicar diferentes estilos CSS dependiendo de las características del dispositivo (ancho, resolución, orientación).",
+           
+        ],
+        correct: 2,
+        justification: "Media queries son fundamentales para responsive design, permitiendo adaptar diseño según viewport, orientación, densidad de pantalla, etc."
+    }
+];
+
+// Initialize quiz
+let userAnswers = new Array(quizData.length).fill(null);
+let quizSubmitted = false;
+
+function initQuiz() {
+    const quizContainer = document.getElementById('quizContainer');
+    
+    quizData.forEach((q, index) => {
+        const questionDiv = document.createElement('div');
+        questionDiv.className = 'quiz-question';
+        questionDiv.innerHTML = `
+            <div class="question-number">${q.number}</div>
+            <div class="question-text">${q.question}</div>
+            <div class="options" data-question="${index}">
+                ${q.options.map((option, optIndex) => `
+                    <div class="option" data-option="${optIndex}">
+                        <input type="radio" id="q${index}_opt${optIndex}" name="q${index}" value="${optIndex}">
+                        <label for="q${index}_opt${optIndex}">${option}</label>
+                    </div>
+                `).join('')}
+            </div>
+        `;
+        
+        quizContainer.appendChild(questionDiv);
+    });
+    
+    // Add event listeners
+    document.querySelectorAll('.options').forEach(optionsDiv => {
+        optionsDiv.addEventListener('change', handleAnswer);
+    });
+    
+    // Add submit button
+    const submitButton = document.createElement('button');
+    submitButton.className = 'submit-quiz-btn';x
+    submitButton.style.cssText = `
+        display: block;
+        margin: 2rem auto;
+        padding: 1rem 3rem;
+        background: var(--accent);
+        color: var(--white);
+        border: none;
+        border-radius: 50px;
+        font-size: 1.125rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+    `;
+    submitButton.addEventListener('click', submitQuiz);
+    submitButton.addEventListener('mouseenter', function() {
+        this.style.transform = 'scale(1.05)';
+        this.style.boxShadow = '0 6px 20px rgba(212, 175, 55, 0.4)';
+    });
+    submitButton.addEventListener('mouseleave', function() {
+        this.style.transform = 'scale(1)';
+        this.style.boxShadow = '0 4px 15px rgba(212, 175, 55, 0.3)';
+    });
+    
+    quizContainer.appendChild(submitButton);
+}
+
+function handleAnswer(e) {
+    if (quizSubmitted) return;
+    
+    const questionIndex = parseInt(e.target.closest('.options').dataset.question);
+    const selectedOption = parseInt(e.target.value);
+    
+    userAnswers[questionIndex] = selectedOption;
+}
+
+function submitQuiz() {
+    if (quizSubmitted) return;
+    
+    // Check if all questions are answered
+    const unanswered = userAnswers.filter(a => a === null).length;
+    if (unanswered > 0) {
+        alert(`Por favor responde todas las preguntas. Faltan ${unanswered} pregunta(s).`);
+        return;
+    }
+    
+    quizSubmitted = true;
+    
+    // Calculate score
+    let score = 0;
+    quizData.forEach((q, index) => {
+        if (userAnswers[index] === q.correct) {
+            score++;
+        }
+    });
+    
+    // Show correct/incorrect answers with justifications
+    document.querySelectorAll('.options').forEach((optionsDiv, qIndex) => {
+        const correctOption = quizData[qIndex].correct;
+        const userOption = userAnswers[qIndex];
+        
+        optionsDiv.querySelectorAll('.option').forEach((optionDiv, optIndex) => {
+            const input = optionDiv.querySelector('input');
+            input.disabled = true;
+            
+            if (optIndex === correctOption) {
+                optionDiv.classList.add('correct');
+            } else if (optIndex === userOption && userOption !== correctOption) {
+                optionDiv.classList.add('incorrect');
+            }
+        });
+        
+        // Add justification below the options
+        const justificationDiv = document.createElement('div');
+        justificationDiv.className = 'justification';
+        justificationDiv.innerHTML = `
+            <div class="justification-header">
+                ${userOption === correctOption ? '✅ ¡Correcto!' : '❌ Respuesta incorrecta'}
+            </div>
+            <div class="justification-content">
+                <strong>Justificación:</strong> ${quizData[qIndex].justification}
+            </div>
+        `;
+        optionsDiv.parentElement.appendChild(justificationDiv);
+    });
+    
+    // Hide submit button
+    document.querySelector('.submit-quiz-btn').style.display = 'none';
+    
+    // Show results
+    const resultsDiv = document.getElementById('quizResults');
+    const scoreNumber = document.getElementById('scoreNumber');
+    const resultsMessage = document.getElementById('resultsMessage');
+    
+    scoreNumber.textContent = score;
+    
+    let message = '';
+    if (score === 10) {
+        message = '¡Perfecto! Dominas completamente los fundamentos de HTML5, CSS3 y multimedia web. 🎉';
+    } else if (score >= 8) {
+        message = '¡Excelente trabajo! Tienes un conocimiento sólido de las tecnologías web modernas. 🌟';
+    } else if (score >= 6) {
+        message = 'Buen desempeño. Conoces las bases pero hay áreas que puedes reforzar. 💪';
+    } else {
+        message = 'Hay oportunidad de mejora. Te recomiendo repasar los conceptos fundamentales. 📚';
+    }
+    
+    resultsMessage.textContent = message;
+    resultsDiv.style.display = 'block';
+    
+    // Show answer key section
+    setTimeout(() => {
+        document.getElementById('answerKey').style.display = 'block';
+    }, 500);
+    
+    // Scroll to results
+    resultsDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+// Tab functionality
+function initTabs() {
+    const tabButtons = document.querySelectorAll('.tab-button');
+    const tabContents = document.querySelectorAll('.tab-content');
+    
+    tabButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            const tabName = button.dataset.tab;
+            
+            // Remove active class from all buttons and contents
+            tabButtons.forEach(btn => btn.classList.remove('active'));
+            tabContents.forEach(content => content.classList.remove('active'));
+            
+            // Add active class to clicked button and corresponding content
+            button.classList.add('active');
+            document.getElementById(`${tabName}-tab`).classList.add('active');
+        });
+    });
+}
+
+
+document.addEventListener('DOMContentLoaded', function() {
+    const buttons = document.querySelectorAll('.tab-button');
+    const contents = document.querySelectorAll('.tab-content');
+
+    buttons.forEach(button => {
+        button.addEventListener('click', () => {
+            const target = button.getAttribute('data-tab');
+
+            // Quitar active de todos los botones y contenidos
+            buttons.forEach(b => b.classList.remove('active'));
+            contents.forEach(c => c.classList.remove('active'));
+
+            // Poner active en el botón clickeado y en el contenido correspondiente
+            button.classList.add('active');
+            document.getElementById(target + '-tab').classList.add('active');
+        });
+    });
+});
+
+
+// Smooth scroll for navigation
+function initSmoothScroll() {
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                const offset = 80; // Navbar height
+                const targetPosition = target.offsetTop - offset;
+                
+                window.scrollTo({
+                    top: targetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+}
+
+// Navbar scroll effect
+function initNavbar() {
+    const nav = document.getElementById('nav');
+    
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 100) {
+            nav.classList.add('scrolled');
+        } else {
+            nav.classList.remove('scrolled');
+        }
+    });
+}
+
+// Scroll animations
+function initScrollAnimations() {
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+            }
+        });
+    }, observerOptions);
+    
+    // Observe elements that should animate on scroll
+    document.querySelectorAll('.analysis-card, .proposal-card, .optimization-item').forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(30px)';
+        el.style.transition = 'all 0.6s ease';
+        observer.observe(el);
+    });
+}
+
+// Initialize everything when DOM is loaded
+document.addEventListener('DOMContentLoaded', () => {
+    initQuiz();
+    initTabs();
+    initSmoothScroll();
+    initNavbar();
+    initScrollAnimations();
+    
+    // Add scroll to top on scroll indicator click
+    const scrollIndicator = document.querySelector('.scroll-indicator');
+    if (scrollIndicator) {
+        scrollIndicator.addEventListener('click', () => {
+            document.querySelector('#quiz').scrollIntoView({ behavior: 'smooth' });
+        });
+    }
+});
+
+// Add some interactive particles effect on hero (optional)
+function createParticles() {
+    const hero = document.querySelector('.hero');
+    const particlesCount = 20;
+    
+    for (let i = 0; i < particlesCount; i++) {
+        const particle = document.createElement('div');
+        particle.style.position = 'absolute';
+        particle.style.width = Math.random() * 4 + 2 + 'px';
+        particle.style.height = particle.style.width;
+        particle.style.background = 'rgba(212, 175, 55, 0.3)';
+        particle.style.borderRadius = '50%';
+        particle.style.left = Math.random() * 100 + '%';
+        particle.style.top = Math.random() * 100 + '%';
+        particle.style.animation = `float ${Math.random() * 10 + 10}s ease-in-out infinite`;
+        particle.style.animationDelay = Math.random() * 5 + 's';
+        
+        hero.appendChild(particle);
+    }
+    
+    // Add float animation
+    const style = document.createElement('style');
+    style.textContent = `
+        @keyframes float {
+            0%, 100% {
+                transform: translate(0, 0);
+            }
+            25% {
+                transform: translate(20px, -20px);
+            }
+            50% {
+                transform: translate(-20px, 20px);
+            }
+            75% {
+                transform: translate(20px, 20px);
+            }
+        }
+    `;
+    document.head.appendChild(style);
+}
+
+// Call createParticles after DOM is loaded
+document.addEventListener('DOMContentLoaded', createParticles);
+</script>
+                    
